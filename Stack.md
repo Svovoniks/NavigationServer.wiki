@@ -1,6 +1,6 @@
-Fast API
-SQLAlchemy
-Docker
-Ngrok
-Graphhopper
-PostgreSQL
+Fast API   
+SQLAlchemy   
+Docker     
+Ngrok   
+Graphhopper   
+PostgreSQL   
