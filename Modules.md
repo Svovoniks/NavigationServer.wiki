@@ -1,15 +1,15 @@
-## main
+## Main
 Handles requests to the server
-## data_models
+## Data_models
 Defines all json objects sent or received by the server
 ## Database
 Contains definitions of   
  * [Database class](Database_class)
  * [Trail_DataBase class](Database_class)
  * [User_DataBase class](Database_class)
-## routing
+## Routing
 Handles queries to the Routing server
-## trail
+## Trail
 Defines [Trail class](Trail_class)
-## user
+## User
 Defines [User class](User_class)
